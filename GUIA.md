@@ -1,5 +1,7 @@
 # Guia de Rust no Termux
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Em evolução.
 
 Esboços de verificação e instalação de Rust no Android.
